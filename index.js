@@ -25,11 +25,11 @@ const CONFIG = {
   OWNER_NUMBER: '5218145662510',
   // Número de WhatsApp QUE SE VINCULARÁ COMO BOT (sin '+' ni espacios).
   // Si lo dejas vacío '', la consola te lo preguntará antes de generar el código de 8 dígitos.
-  BOT_NUMBER: '15482975016',
+  BOT_NUMBER: '',
   // Déjalo vacío al inicio, agrega el bot al grupo, escribe .idgrupo y pégalo aquí
   GROUP_ID: '120363432832055491@g.us',
   ZONA_HORARIA: 'America/Monterrey',
-  
+
   // false = te avisa por privado y espera que respondas .aprobar / .rechazar
   // true  = los aprueba automáticamente y te manda un aviso privado de quién entró
   AUTO_APROBAR: false,
